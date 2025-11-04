@@ -1,0 +1,18 @@
+.footer {
+  text-align: center;
+  padding: 60px;
+  background-color: #971212;
+}
+
+.footer a {
+  font-size: 30px;
+  color:  #090909;
+}
+
+.footer p {
+  color: white;
+}
+
+.footer .fas {
+  color: #f4ecec;
+}
